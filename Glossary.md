@@ -1,4 +1,4 @@
-Dai Glossary
+Monolithos Glossary
 ============
 
 ## General
@@ -61,8 +61,8 @@ Dai Glossary
 - `frob`: modify a CDP
   - `lock`: transfer collateral into a CDP
   - `free`: transfer collateral from a CDP
-  - `draw`: increase CDP debt, creating Dai
-  - `wipe`: decrease CDP debt, destroying Dai
+  - `draw`: increase CDP debt, creating MCR
+  - `wipe`: decrease CDP debt, destroying MCR
   - `dink`: change in collateral
   - `dart`: change in debt
   - `calm`: true when the CDP remains under both collateral and total debt
@@ -75,7 +75,7 @@ Dai Glossary
   - `dink`: amount of collateral to exchange
   - `dart`: amount of stablecoin debt to exchange
 
-- `wish`: check whether an address is allowed to modify another address's gem or dai balance
+- `wish`: check whether an address is allowed to modify another address's gem or MCR balance
   - `hope`: enable `wish` for a pair of addresses
   - `nope`: disable `wish` for a pair of addresses
 
@@ -122,12 +122,12 @@ Dai Glossary
 ## Auctions - Flipper,Flopper,Flapper
 
 - `flip`: collateral auction (selling collateral for stablecoins)
-- `flop`: debt auction (covering debt by inflating MKR and selling for stablecoins)
-- `flap`: surplus auction (selling stablecoins for MKR)
+- `flop`: debt auction (covering debt by inflating MDT and selling for stablecoins)
+- `flap`: surplus auction (selling stablecoins for MDT)
 
 - `lot`: quantity up for auction
 - `bid`: quantity being offered for the `lot`
-- `tab`: total dai to be raised (in `flip` auction)
+- `tab`: total MCR to be raised (in `flip` auction)
 - `guy`: high bidder
 - `gal`: recipient of auction income
 - `ttl`: bid lifetime
